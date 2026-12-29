@@ -37,7 +37,7 @@ Verify these values against current WHO and Kemenkes guidance before official us
 ## Roadmap this week
 
 - [x] Mon: scaffold, facilities and data model
-- [ ] Tue: logger and shipment simulator and storage
+- [x] Tue: logger and shipment simulator and storage
 - [ ] Wed: REST API, excursion detection and alerts
 - [ ] Thu: dashboard
 - [ ] Fri: map, shipments and alerts panel
