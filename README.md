@@ -38,7 +38,7 @@ Verify these values against current WHO and Kemenkes guidance before official us
 
 - [x] Mon: scaffold, facilities and data model
 - [x] Tue: logger and shipment simulator and storage
-- [ ] Wed: REST API, excursion detection and alerts
+- [x] Wed: REST API, excursion detection and alerts
 - [ ] Thu: dashboard
 - [ ] Fri: map, shipments and alerts panel
 - [ ] Sat: Docker, tests and documentation
