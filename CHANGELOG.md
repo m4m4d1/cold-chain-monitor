@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Bilingual (EN/ID) dashboard: summary, facility table, unit cards, stock at risk and a 72-hour
+  temperature chart with the +2 to +8 °C band.
 - REST API: facilities, units, shipments, summary, alerts and a logger ingest endpoint (`/docs` for details).
 - Excursion detection, cumulative exposure, unit status and stock at risk (shake test, VVM check).
 - Temperature logger simulator (compressor cycles, door openings, power outages, solar nights,

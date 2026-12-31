@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaccine Cold-Chain Monitor · Indonesia</title>
+<meta name="description" content="Vaccine fridges and cold boxes in Indonesia's remote (3T) regions: temperature excursions, freeze events and stock at risk.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="logo" aria-hidden="true">❄</div>
+    <div class="title">
+      <h1><span class="t-en">Vaccine Cold-Chain Monitor</span><span class="t-id">Pemantau Rantai Dingin Vaksin</span></h1>
+      <p><span class="t-en">3T regions of NTT, Maluku and Papua · vaccines kept at +2 to +8 °C</span><span class="t-id">Daerah 3T di NTT, Maluku dan Papua · vaksin disimpan pada +2 s/d +8 °C</span></p>
+    </div>
+    <div class="top-right">
+      <span class="pill demo-pill"><span class="t-en">Demo · simulated data</span><span class="t-id">Demo · data simulasi</span></span>
+      <span class="pill" id="updated">…</span>
+      <button class="lang" type="button" aria-label="Switch language"><span data-l="en">EN</span><span data-l="id">ID</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="kpis" id="kpis" aria-label="Summary"></section>
+
+  <section class="grid">
+    <div class="panel">
+      <h2><span class="t-en">Stores and puskesmas</span><span class="t-id">Gudang dan puskesmas</span><span class="muted"><span class="t-en">click a row for details</span><span class="t-id">klik baris untuk detail</span></span></h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr>
+            <th><span class="t-en">Facility</span><span class="t-id">Fasilitas</span></th>
+            <th><span class="t-en">Level</span><span class="t-id">Tingkat</span></th>
+            <th>Status</th>
+            <th class="num"><span class="t-en">Units</span><span class="t-id">Unit</span></th>
+            <th class="num"><span class="t-en">Now °C</span><span class="t-id">Kini °C</span></th>
+            <th class="num"><span class="t-en">Doses at risk</span><span class="t-id">Dosis berisiko</span></th>
+          </tr></thead>
+          <tbody id="facility-rows"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel" id="detail">
+      <div class="detail-head">
+        <div>
+          <h3 id="d-name">…</h3>
+          <div class="muted" id="d-where"></div>
+          <div id="d-status"></div>
+        </div>
+        <div class="big-index"><b id="d-risk">–</b><div class="muted" id="d-risk-of"></div></div>
+      </div>
+      <div class="units" id="d-units"></div>
+      <div class="stock" id="d-stock"></div>
+      <div class="chart-box"><canvas id="d-chart" aria-label="Temperature, last 72 hours"></canvas></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="t-en">Simulated data: places are real, facility names and numbers are fictional. Limits per WHO guidance and Permenkes 12/2017; verify before official use. Open source (MIT).</span>
+  <span class="t-id">Data simulasi: lokasi nyata, nama fasilitas dan angka fiktif. Batas sesuai panduan WHO dan Permenkes 12/2017; periksa sebelum penggunaan resmi. Sumber terbuka (MIT).</span>
+  <a href="https://github.com/m4m4d1/cold-chain-monitor">GitHub</a>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
