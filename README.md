@@ -40,7 +40,7 @@ Verify these values against current WHO and Kemenkes guidance before official us
 - [x] Tue: logger and shipment simulator and storage
 - [x] Wed: REST API, excursion detection and alerts
 - [x] Thu: dashboard
-- [ ] Fri: map, shipments and alerts panel
+- [x] Fri: map, shipments and alerts panel
 - [ ] Sat: Docker, tests and documentation
 - [ ] Sun: live demo and v1.0 release
 

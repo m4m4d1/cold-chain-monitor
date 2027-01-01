@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Map of stores and puskesmas (colour by status) with shipments on the road, and a 24-hour alerts
+  panel linked to the facility detail.
 - Bilingual (EN/ID) dashboard: summary, facility table, unit cards, stock at risk and a 72-hour
   temperature chart with the +2 to +8 °C band.
 - REST API: facilities, units, shipments, summary, alerts and a logger ingest endpoint (`/docs` for details).
