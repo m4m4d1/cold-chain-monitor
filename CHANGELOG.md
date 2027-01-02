@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Dockerfile, tests for the logger ingest endpoint and API key, and full documentation.
 - Map of stores and puskesmas (colour by status) with shipments on the road, and a 24-hour alerts
   panel linked to the facility detail.
 - Bilingual (EN/ID) dashboard: summary, facility table, unit cards, stock at risk and a 72-hour
